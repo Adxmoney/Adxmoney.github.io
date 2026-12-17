@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /app
+Disallow: /admin
+Disallow: /account/setup
+Disallow: /subscribe
+Disallow: /dashboard
+Sitemap: https://adxmoney.github.io/sitemap.xml
