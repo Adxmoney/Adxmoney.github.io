@@ -5,7 +5,7 @@ const BASE = new URL(SCOPE).pathname.endsWith("/")
   ? new URL(SCOPE).pathname
   : `${new URL(SCOPE).pathname}/`;
 const urlFor = (path) => `${BASE}${path.replace(/^\/+/, "")}`;
-const CACHE = "adx-v3-offline-2026-12-17-vercel";
+const CACHE = "adx-v3-offline-2026-12-18-github";
 const PRECACHE = [
   urlFor(""),
   urlFor("index.html"),
